@@ -1,3 +1,4 @@
+# CodebaseMCP
 # Codebase Intelligence MCP Server
 
 An MCP server for analyzing codebases, identifying architectural patterns, and suggesting improvements.
