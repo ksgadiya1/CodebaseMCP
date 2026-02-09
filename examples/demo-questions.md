@@ -1,0 +1,4 @@
+- Is this project following MVC?
+- Where is authentication handled?
+- Trace the login feature.
+- Which file should be refactored first?
